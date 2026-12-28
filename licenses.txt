@@ -1,0 +1,14 @@
+톡톡 영어 (웹 버전)에 사용한 것
+
+- 음성 인식 모델: Moonshine base (Useful Sensors), MIT License
+  ONNX 변환본: onnx-community/moonshine-base-ONNX (Hugging Face)
+- 선생님 목소리: Kokoro-82M (hexgrad)로 미리 만든 소리, Apache License 2.0
+- @huggingface/transformers, Apache License 2.0
+- ONNX Runtime Web (Microsoft), MIT License
+- React (Meta), MIT License
+- 뉴스 수업: 원문의 출처와 이용 조건은 각 수업 마지막 화면에 표시합니다. 원문을 쉬운 영어로 고쳐 썼습니다.
+
+MIT License
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
